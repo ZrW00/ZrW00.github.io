@@ -29,16 +29,21 @@ redirect_from:
 <span class='anchor' id='#-news'></span>
 
 # 🔥 News
-- *2026.02.23*: &nbsp;One Paper has been accepted at CVPR 2026 🎉🎉.
-- *2025.11.08*: &nbsp;One Paper has been accepted at AAAI 2026 🎉🎉. 
-- *2025.08.22*: &nbsp;One Paper has been accepted at EMNLP 2025 🎉🎉. 
-- *2025.07.24*: &nbsp;One Paper has been accepted at ICCV 2025 🎉🎉. 
-- *2025.05.15*: &nbsp;One Paper has been accepted at ACL 2025 🎉🎉. 
-- *2025.02.26*: &nbsp;One Paper has been published at TNNLS 🎉🎉. 
-- *2024.12.25*: &nbsp;One Paper has been accepted at Journal of Cyber Security 🎉🎉. 
-- *2024.12.15*: &nbsp;One Paper has been accepted at NAACL 2025 🎉🎉. 
-- *2024.12.01*: &nbsp;One Paper has been accepted at COLING 2025 🎉🎉. 
-- *2024.08.10*: &nbsp;One Paper has been published at ACL 2024 🎉🎉. 
+
+- *2026.11* · [TrojanRAG](https://doi.org/10.1016/j.neunet.2026.109951) has been accepted at Neural Networks. 🎉
+- *2026.05* · [Mobile-Aptus](https://doi.org/10.1109/TASLPRO.2026.3698245) has been accepted at IEEE TASLP. 🎉
+- *2026.03* · [AutoSOP](https://doi.org/10.1007/978-981-92-2856-0_34) has been accepted at KSEM 2026. 🎉
+- *2026.02* · [StaR](https://arxiv.org/abs/2509.13615) has been accepted at CVPR 2026. 🎉
+- *2025.11* · [GEM](https://arxiv.org/abs/2505.12842) has been accepted at AAAI 2026. 🎉
+- *2025.08* · [AgentGhost](https://aclanthology.org/2025.findings-emnlp.411/) has been accepted at EMNLP 2025 Findings. 🎉
+- *2025.07* · [TMKE](https://iccv.thecvf.com/virtual/2025/poster/230) has been accepted at ICCV 2025. 🎉
+- *2025.05* · [OS-Kairos](https://aclanthology.org/2025.findings-acl.348/) has been accepted at ACL 2025 Findings. 🎉
+- *2025.05* · [MKF-ADS](https://doi.org/10.1109/TVT.2025.3564575) has been accepted at IEEE TVT. 🎉
+- *2025.02* · [Backdoor Attacks and Countermeasures in Natural Language Processing Models](https://ieeexplore.ieee.org/document/10905032) has been accepted at IEEE TNNLS. 🎉
+- *2024.12* · [A Survey on Textual Backdoor Defense for Language Models](https://jcs.iie.ac.cn/xxaqxb/ch/reader/view_abstract.aspx?file_no=20260203&flag=1) has been accepted at Journal of Cyber Security. 🎉
+- *2024.12* · [SynGhost](https://aclanthology.org/2025.findings-naacl.196/) has been accepted at NAACL 2025 Findings. 🎉
+- *2024.12* · [GraCeFul](https://aclanthology.org/2025.coling-main.220/) has been accepted at COLING 2025. 🎉
+- *2024.08* · [MuScleLoRA](https://aclanthology.org/2024.acl-long.441/) has been accepted at ACL 2024. 🎉
 
 <span class='anchor' id='-publications'></span>
 

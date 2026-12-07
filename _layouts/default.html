@@ -11,7 +11,10 @@ layout: compress
       .map-container {
         display: flex;
         justify-content: center;
-        margin: 20px 0;
+        margin: 20px 1rem;
+      }
+      .map-container canvas {
+        height: auto !important;
       }
     </style>
   </head>
@@ -35,8 +38,10 @@ layout: compress
     </div>
     
     {% include scripts.html %}
-    <div class="map-container">
-      <a href="https://clustrmaps.com/site/1c5s5" title="Visit tracker"><img src="//clustrmaps.com/map_v2.png?cl=ffffff&w=400&t=tt&d=WDXIYILNlnl2RDdrDmGAZBLTmL2jmPflG0z7gO0x0G0"  alt='Visitor Map' width="400" height="200"/></a>
-    </div>
+    {% if page.url == '/' %}
+    <aside class="map-container" aria-label="Visitor locations over the past 24 hours">
+      <script async src="https://feed-pulse.com/api/embed/visitor-globe.js?site_id=67b284d3-fcf9-4fde-9337-8d455f9ca361&amp;map=flat&amp;sz=md&amp;theme=sky"></script>
+    </aside>
+    {% endif %}
   </body>
 </html>
