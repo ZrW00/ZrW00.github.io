@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  {% include head/custom.html %}
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script defer src="assets/js/home.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#about-me">Skip to content</a>
+  <header class="bar">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Zongru Wu, home"><img src="images/wzr.svg" alt="" width="44" height="44"><span>{{ site.author.name }}</span></a>
+      <nav id="nav" aria-label="Main">
+        {% for item in site.data.navigation.main %}
+        <a href="{{ item.url }}" title="{{ item.title }}" aria-label="{{ item.title }}"><span>{{ item.title }}</span></a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  {% assign author = site.author %}
+  <div class="wrap columns">
+    <aside class="profile" aria-label="Contact information">
+      <div class="portrait"><img src="{{ author.avatar }}" alt="{{ author.name }}" width="1280" height="1280"></div>
+      <div class="identity">
+        <h1>{{ author.name }} <span lang="zh-Hans">吴宗儒</span></h1>
+        <p><strong>PhD Candidate</strong><br>{{ author.bio }}</p>
+        <p class="location">{{ author.location }}</p>
+      </div>
+      <div class="contacts">
+        <a href="mailto:{{ author.email }}"><i aria-hidden="true" class="mail"></i>{{ author.email }}</a>
+        <a href="{{ author.googlescholar }}"><i aria-hidden="true" class="ai ai-google-scholar"></i>Google Scholar</a>
+        <a href="https://github.com/{{ author.github }}"><i aria-hidden="true" class="github"></i>GitHub</a>
+        <a href="{{ author.researchgate }}"><i aria-hidden="true" class="ai ai-researchgate"></i>ResearchGate</a>
+        <a href="{{ author.dblp }}"><i aria-hidden="true" class="ai ai-dblp"></i>DBLP</a>
+        <a href="{{ author.orcid }}"><i aria-hidden="true" class="ai ai-orcid"></i>ORCID</a>
+      </div>
+    </aside>
+    <main>{{ content }}</main>
+  </div>
+  <dialog class="zoom" aria-labelledby="figure-title">
+    <header>
+      <strong id="figure-title"></strong>
+      <button type="button" aria-label="Close figure">×</button>
+    </header>
+    <img alt="">
+  </dialog>
+  <footer class="wrap">
+    <a href="#top">Back to top ↑</a>
+    <aside class="map-container" aria-label="Visitor locations over the past 24 hours">
+      <script async src="https://feed-pulse.com/api/embed/visitor-globe.js?site_id=67b284d3-fcf9-4fde-9337-8d455f9ca361&amp;map=flat&amp;sz=md&amp;theme=ivory"></script>
+    </aside>
+  </footer>
+  {% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
+</body>
+</html>

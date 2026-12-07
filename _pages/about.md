@@ -1,255 +1,287 @@
 ---
+layout: home
 permalink: /
-title: ""
-excerpt: ""
-author_profile: true
-redirect_from: 
+title: Zongru Wu
+excerpt: "Zongru Wu studies continuous adaptation in AI agents, GUI interaction, and language model security."
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+<h2 id="about-me">About</h2>
 
-<span class='anchor' id='about-me'></span>
+<div class="panel bio" markdown="1">
 
-# 🙋‍♂️ About Me
+I am a PhD candidate at the School of Cyber Science and Engineering, **Shanghai Jiao Tong University**, advised by [Gongshen Liu](https://www.cs.sjtu.edu.cn/jiaoshiml/liugongshen.html) and [Zhuosheng Zhang](https://bcmi.sjtu.edu.cn/home/zhangzs/). I am also a visiting PhD student at the School of Computing, **National University of Singapore**, working with [Wynne Hsu](https://www.comp.nus.edu.sg/~whsu/), [Mong Li Lee](https://www.comp.nus.edu.sg/~leeml/) and [Hao Fei](https://haofei.vip/). I received my bachelor's degree in Cyber Science and Engineering from Wuhan University in 2022.
 
-- I am a four-year Ph.D. candidate at <span style="color:purple">**the School of Cyber Science and Engineering, Shanghai Jiao Tong University**</span>, advised by <span style="color:purple">**[Prof. Gongshen Liu](https://www.cs.sjtu.edu.cn/jiaoshiml/liugongshen.html)**</span> and <span style="color:purple">**[Asst. Prof. Zhuosheng Zhang](https://bcmi.sjtu.edu.cn/home/zhangzs/)**</span>. 
-- Currently, I am also supervised by <span style="color:purple">**[Professor Wynne Hsu](https://www.comp.nus.edu.sg/~whsu/)**</span>, <span style="color:purple">**[Professor Lee Mong Li](https://www.comp.nus.edu.sg/~leeml/)**</span>, and <span style="color:purple">**[Senior Research Fellow Hao Fei](https://haofei.vip/#)**</span> at School of Computing, National University of Singapore (NUS).
-- I received my B.S. degree from of Cyber Science and Engineering, Wuhan University in 2022.
-- My general research interest lies in <span style="color:purple">**Large Language Model Powered Agents**</span> and <span style="color:purple">**Security of Large Language Models**(Backdoor)</span>.
-- **Call for Collaboration**: If you're a Ph.D./Master/Bachelor student and interested in working with me, feel free to email me. 欢迎对我的研究感兴趣的同学邮件/微信联系我合作，尤其欢迎计划选择刘功申/张倬胜教授作为导师的本科生/硕士生。
+My research focuses on **LLM agents** and **language model security**. I study how agents continually adapt after deployment, interact with graphical interfaces, and respond to backdoor attacks.
 
-
-<span class='anchor' id='#-news'></span>
-
-# 🔥 News
-
-- *2026.11* · [TrojanRAG](https://doi.org/10.1016/j.neunet.2026.109951) has been accepted at Neural Networks. 🎉
-- *2026.05* · [Mobile-Aptus](https://doi.org/10.1109/TASLPRO.2026.3698245) has been accepted at IEEE TASLP. 🎉
-- *2026.03* · [AutoSOP](https://doi.org/10.1007/978-981-92-2856-0_34) has been accepted at KSEM 2026. 🎉
-- *2026.02* · [StaR](https://arxiv.org/abs/2509.13615) has been accepted at CVPR 2026. 🎉
-- *2025.11* · [GEM](https://arxiv.org/abs/2505.12842) has been accepted at AAAI 2026. 🎉
-- *2025.08* · [AgentGhost](https://aclanthology.org/2025.findings-emnlp.411/) has been accepted at EMNLP 2025 Findings. 🎉
-- *2025.07* · [TMKE](https://iccv.thecvf.com/virtual/2025/poster/230) has been accepted at ICCV 2025. 🎉
-- *2025.05* · [OS-Kairos](https://aclanthology.org/2025.findings-acl.348/) has been accepted at ACL 2025 Findings. 🎉
-- *2025.05* · [MKF-ADS](https://doi.org/10.1109/TVT.2025.3564575) has been accepted at IEEE TVT. 🎉
-- *2025.02* · [Backdoor Attacks and Countermeasures in Natural Language Processing Models](https://ieeexplore.ieee.org/document/10905032) has been accepted at IEEE TNNLS. 🎉
-- *2024.12* · [A Survey on Textual Backdoor Defense for Language Models](https://jcs.iie.ac.cn/xxaqxb/ch/reader/view_abstract.aspx?file_no=20260203&flag=1) has been accepted at Journal of Cyber Security. 🎉
-- *2024.12* · [SynGhost](https://aclanthology.org/2025.findings-naacl.196/) has been accepted at NAACL 2025 Findings. 🎉
-- *2024.12* · [GraCeFul](https://aclanthology.org/2025.coling-main.220/) has been accepted at COLING 2025. 🎉
-- *2024.08* · [MuScleLoRA](https://aclanthology.org/2024.acl-long.441/) has been accepted at ACL 2024. 🎉
-
-<span class='anchor' id='-publications'></span>
-
-# 📝 Publications
-
-## Preprints
-
-<div class='paper-box paper-box--featured'><div class='paper-box-image'><div><div class="badge">Featured Preprint</div><img src='images/muse.png' alt="Five stages of agent evolution from human-engineered maintenance to recursive meta-evolution" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-**[Metacognitive Unison Self-Evolution](https://arxiv.org/abs/2611.38731)**
-
-**Zongru Wu**, Hongbo Qiu, Yi Ren, Bobo Li, Tianjie Ju, Kelvin J. L. Koa, Wynne Hsu, Mong Li Lee, Hao Fei, Zhuosheng Zhang, Gongshen Liu, Michael Wooldridge, Shengqiong Wu
-
-How can agents **keep learning after deployment** as tasks change and expert feedback becomes scarce?
-
-We formalize agent evolution through a six-component **evolutionary strategy**. Our **five-stage framework** traces the progression from human-engineered maintenance to recursive meta-evolution. Each stage specifies who directs adaptation, where supervision comes from, and which components evolve together.
-
-**MUSE** implements Stage 4, metacognitive self-evolution. It diagnoses capability gaps to decide when and what to update, derives practice tasks and rewards from interactions, and coordinates changes to model weights, tools, stored experience, and guiding principles.
+<div class="collaboration">
+  <strong>Prospective collaborators:</strong> Feel free to <a href="mailto:{{ site.author.email }}">email me</a> to discuss or collaborate on any research topic that interests you.
+  <span lang="zh-Hans">欢迎邮件联系我，讨论或合作任何你感兴趣的课题。</span>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/queryInferenceDemo.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<h2 id="-news">News</h2>
 
-[Smoothing Grounding and Reasoning for MLLM-Powered GUI Agents with Query-Oriented Pivot Tasks](https://arxiv.org/abs/2503.00401)
+<div class="panel news" tabindex="0" aria-labelledby="-news" markdown="1">
 
-**Zongru Wu**, Pengzhou Cheng, Zheng Wu, Tianjie Ju, Zhuosheng Zhang, Gongshen Liu
+- *2026.11* [TrojanRAG](https://doi.org/10.1016/j.neunet.2026.109951) has been accepted at Neural Networks.
+- *2026.05* [Mobile-Aptus](https://doi.org/10.1109/TASLPRO.2026.3698245) has been accepted at IEEE TASLP.
+- *2026.03* [AutoSOP](https://doi.org/10.1007/978-981-92-2856-0_34) has been accepted at KSEM 2026.
+- *2026.02* [StaR](https://arxiv.org/abs/2509.13615) has been accepted at CVPR 2026.
+- *2025.11* [GEM](https://arxiv.org/abs/2505.12842) has been accepted at AAAI 2026.
+- *2025.08* [AgentGhost](https://aclanthology.org/2025.findings-emnlp.411/) has been accepted at EMNLP 2025 Findings.
+- *2025.07* [TMKE](https://iccv.thecvf.com/virtual/2025/poster/230) has been accepted at ICCV 2025.
+- *2025.05* [OS-Kairos](https://aclanthology.org/2025.findings-acl.348/) has been accepted at ACL 2025 Findings.
+- *2025.05* [MKF-ADS](https://doi.org/10.1109/TVT.2025.3564575) has been accepted at IEEE TVT.
+- *2025.02* [Backdoor Attacks and Countermeasures in Natural Language Processing Models](https://ieeexplore.ieee.org/document/10905032) has been accepted at IEEE TNNLS.
+- *2024.12* [A Survey on Textual Backdoor Defense for Language Models](https://jcs.iie.ac.cn/xxaqxb/ch/reader/view_abstract.aspx?file_no=20260203&flag=1) has been accepted at Journal of Cyber Security.
+- *2024.12* [SynGhost](https://aclanthology.org/2025.findings-naacl.196/) has been accepted at NAACL 2025 Findings.
+- *2024.12* [GraCeFul](https://aclanthology.org/2025.coling-main.220/) has been accepted at COLING 2025.
+- *2024.08* [MuScleLoRA](https://aclanthology.org/2024.acl-long.441/) has been accepted at ACL 2024.
 
-- Query inference connects visual grounding with action selection by teaching GUI agents to infer what the user wants from a target element.
-</div>
-</div>
-
-## Published and Accepted Papers
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><img src='images/CVPR2026.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[See, Think, Act: Teaching Multimodal Agents to Effectively Interact with GUI by Identifying Toggles](https://arxiv.org/abs/2509.13615)
-
-**Zongru Wu**, Rui Mao, Zhiyuan Tian, Pengzhou Cheng, Tianjie Ju, Zheng Wu, Lingzhong Dong, Haiyue Sheng, Zhuosheng Zhang, Gongshen Liu
-
--  In this work, we introduce a state control benchmark, revealing the unreliability of existing multimodal agents in GUI toggle control. To this end, we propose **St**ate-**a**ware **R**easoning (StaR), a multimodal reasoning method that enables agents to perceive the current toggle state, infer the desired state from the instruction, and act accordingly. StaR boosts toggle execution accuracy by over 30%.
-</div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">COLING 2025</div><img src='images/COLING2025.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<h2 id="-publications">Publications</h2>
+<p class="legend"><sup>†</sup> Corresponding author</p>
 
-[Gracefully Filtering Backdoor Samples for Generative Large Language Models without Retraining](https://aclanthology.org/2025.coling-main.220/)
+### Preprints
 
-**Zongru Wu**, Pengzhou Cheng, Lingyong Fang, Zhuosheng Zhang, Gongshen Liu
+<article class="paper featured" markdown="1">
+<div class="illustration"><a class="figure" href="images/muse.png" aria-label="Enlarge figure for Metacognitive Unison Self-Evolution"><img src="images/muse.png" alt="Five stages of agent evolution from human-engineered maintenance to recursive meta-evolution" loading="lazy"></a></div>
 
-- We reveal a distinct separation between the gradients of backdoor and clean samples in the frequency space. Based on this, we propose Gradient Clustering in the Frequency Space for Backdoor Sample Filtering (GraCeFul), which leverages sample-wise gradients in the frequency space to effectively identify backdoor samples without requiring retraining LLMs.
-</div>
-</div>
+<span class="venue">Featured Preprint</span>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2024</div><img src='images/ACL2024.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+#### [Metacognitive Unison Self-Evolution](https://arxiv.org/abs/2611.38731)
 
-[Acquiring Clean Language Models from Backdoor Poisoned Datasets by Downscaling Frequency Space](https://aclanthology.org/2024.acl-long.441/)
+**Zongru Wu**, Hongbo Qiu, Yi Ren, Bobo Li, Tianjie Ju, Kelvin J. L. Koa, Wynne Hsu, Mong Li Lee, Hao Fei, Zhuosheng Zhang<sup>†</sup>, Gongshen Liu<sup>†</sup>, Michael Wooldridge, Shengqiong Wu<sup>†</sup>
 
-**Zongru Wu**, Zhuosheng Zhang, Pengzhou Cheng, Gongshen Liu
+- Most agents remain largely fixed after deployment. How can they **continuously adapt** to dynamic, open-ended environments?
+- We formalize agent evolution through a six-component **evolutionary strategy** and define **five stages** based on evolutionary autonomy, supervision autonomy, and the scope and coordination of updates.
+- **MUSE** explores Stage 4, metacognitive self-evolution. It diagnoses capability gaps to decide when and what to update, derives tasks and rewards from interactions, and coordinates changes to model weights, tools, experience, and principles.
 
-- We conduct Fourier Analysis to the clean and backdoor mapping and reveal the low-frequency bias on backdoor mapping, which results in the faster convergence of backdoor mapping. Based on this phenomenon, we propose a novel approach that encourages language models to prioritize clean mapping by downscaling in the frequency space, thus efficiently reducing the average success rate of backdoor attacks.
-</div>
-</div>
+</article>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Neural Networks</div><img src='images/trojanrag.png' alt="TrojanRAG overview of retrieval and generation" loading="lazy" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/queryInferenceDemo.png" aria-label="Enlarge figure for Smoothing Grounding and Reasoning for MLLM-Powered GUI Agents with Query-Oriented Pivot Tasks"><img src="images/queryInferenceDemo.png" alt="Smoothing Grounding and Reasoning for MLLM-Powered GUI Agents with Query-Oriented Pivot Tasks figure" loading="lazy"></a></div>
 
-[TrojanRAG: Retrieval-Augmented Generation Can Be a Backdoor Driver in Large Language Models](https://doi.org/10.1016/j.neunet.2026.109951)
+<span class="venue preprint">Preprint</span>
 
-Pengzhou Cheng, Yidong Ding, Tianjie Ju, **Zongru Wu**, Wei Du, Haodong Zhao, Haiyang Yu, Ping Yi, Zhuosheng Zhang, Gongshen Liu
+#### [Smoothing Grounding and Reasoning for MLLM-Powered GUI Agents with Query-Oriented Pivot Tasks](https://arxiv.org/abs/2503.00401)
+
+**Zongru Wu**, Pengzhou Cheng, Zheng Wu, Tianjie Ju, Zhuosheng Zhang<sup>†</sup>, Gongshen Liu<sup>†</sup>
+
+- Query inference connects visual grounding with action selection by teaching GUI agents to infer the intent behind a target element.
+
+</article>
+
+### Published and Accepted Papers
+
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/CVPR2026.png" aria-label="Enlarge figure for See, Think, Act: Teaching Multimodal Agents to Effectively Interact with GUI by Identifying Toggles"><img src="images/CVPR2026.png" alt="See, Think, Act figure" loading="lazy"></a></div>
+
+<span class="venue">CVPR 2026</span>
+
+#### [See, Think, Act: Teaching Multimodal Agents to Effectively Interact with GUI by Identifying Toggles](https://arxiv.org/abs/2509.13615)
+
+**Zongru Wu**, Rui Mao, Zhiyuan Tian, Pengzhou Cheng, Tianjie Ju, Zheng Wu, Lingzhong Dong, Haiyue Sheng, Zhuosheng Zhang<sup>†</sup>, Gongshen Liu<sup>†</sup>
+
+- StaR identifies the current and desired states of a GUI toggle before deciding whether to click it.
+
+</article>
+
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/COLING2025.png" aria-label="Enlarge figure for Gracefully Filtering Backdoor Samples for Generative Large Language Models without Retraining"><img src="images/COLING2025.png" alt="Gracefully Filtering Backdoor Samples for Generative Large Language Models without Retraining figure" loading="lazy"></a></div>
+
+<span class="venue">COLING 2025</span>
+
+#### [Gracefully Filtering Backdoor Samples for Generative Large Language Models without Retraining](https://aclanthology.org/2025.coling-main.220/)
+
+**Zongru Wu**, Pengzhou Cheng, Lingyong Fang, Zhuosheng Zhang<sup>†</sup>, Gongshen Liu<sup>†</sup>
+
+- GraCeFul separates poisoned samples from clean data by clustering their gradients in the frequency domain, without retraining the model.
+
+</article>
+
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/ACL2024.png" aria-label="Enlarge figure for Acquiring Clean Language Models from Backdoor Poisoned Datasets by Downscaling Frequency Space"><img src="images/ACL2024.png" alt="Acquiring Clean Language Models from Backdoor Poisoned Datasets by Downscaling Frequency Space figure" loading="lazy"></a></div>
+
+<span class="venue">ACL 2024</span>
+
+#### [Acquiring Clean Language Models from Backdoor Poisoned Datasets by Downscaling Frequency Space](https://aclanthology.org/2024.acl-long.441/)
+
+**Zongru Wu**, Zhuosheng Zhang<sup>†</sup>, Pengzhou Cheng, Gongshen Liu<sup>†</sup>
+
+- MuScleLoRA slows the learning of low-frequency backdoor patterns so language models can learn from clean examples in poisoned datasets.
+
+</article>
+
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/trojanrag.png" aria-label="Enlarge figure for TrojanRAG: Retrieval-Augmented Generation Can Be a Backdoor Driver in Large Language Models"><img src="images/trojanrag.png" alt="TrojanRAG overview of retrieval and generation" loading="lazy"></a></div>
+
+<span class="venue journal">Neural Networks</span>
+
+#### [TrojanRAG: Retrieval-Augmented Generation Can Be a Backdoor Driver in Large Language Models](https://doi.org/10.1016/j.neunet.2026.109951)
+
+Pengzhou Cheng, Yidong Ding, Tianjie Ju, **Zongru Wu**, Wei Du, Haodong Zhao, Haiyang Yu, Ping Yi, Zhuosheng Zhang<sup>†</sup>, Gongshen Liu<sup>†</sup>
 
 - TrojanRAG shows how a compromised retriever can steer language model responses across tasks without changing the generator.
-</div>
-</div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TASLP 2026</div><img src='images/mobile-aptus.png' alt="Mobile-Aptus requests help during a shopping task" loading="lazy" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+</article>
 
-[Mobile-Aptus: Confidence-Driven Proactive and Robust Interaction in MLLM-Based Mobile-Using Agents](https://doi.org/10.1109/TASLPRO.2026.3698245)
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/mobile-aptus.png" aria-label="Enlarge figure for Mobile-Aptus: Confidence-Driven Proactive and Robust Interaction in MLLM-Based Mobile-Using Agents"><img src="images/mobile-aptus.png" alt="Mobile-Aptus requests help during a shopping task" loading="lazy"></a></div>
 
-Zheng Wu, Pengzhou Cheng, **Zongru Wu**, Yuan Guo, Tianjie Ju, Aston Zhang, Gongshen Liu, Zhuosheng Zhang
+<span class="venue journal">TASLP 2026</span>
+
+#### [Mobile-Aptus: Confidence-Driven Proactive and Robust Interaction in MLLM-Based Mobile-Using Agents](https://doi.org/10.1109/TASLPRO.2026.3698245)
+
+Zheng Wu, Pengzhou Cheng, **Zongru Wu**, Yuan Guo, Tianjie Ju, Aston Zhang, Gongshen Liu, Zhuosheng Zhang<sup>†</sup>
 
 - Mobile-Aptus calibrates confidence at each step so mobile agents can decide when to act independently and when to ask for help.
-</div>
-</div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">KSEM 2026</div><img src='images/autosop.png' alt="AutoSOP converts manuals into plans for navigating software interfaces" loading="lazy" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+</article>
 
-[Domain Adaptation of MLLM-Based GUI Agents in Documentation-Rich Environments with Standard Operating Procedures](https://doi.org/10.1007/978-981-92-2856-0_34)
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/autosop.png" aria-label="Enlarge figure for Domain Adaptation of MLLM-Based GUI Agents in Documentation-Rich Environments with Standard Operating Procedures"><img src="images/autosop.png" alt="AutoSOP converts manuals into plans for navigating software interfaces" loading="lazy"></a></div>
 
-Lingzhong Dong, Ziqi Zhou, Pengzhou Cheng, **Zongru Wu**, Zheng Wu, Gongshen Liu, Zhuosheng Zhang
+<span class="venue">KSEM 2026</span>
+
+#### [Domain Adaptation of MLLM-Based GUI Agents in Documentation-Rich Environments with Standard Operating Procedures](https://doi.org/10.1007/978-981-92-2856-0_34)
+
+Lingzhong Dong, Ziqi Zhou, Pengzhou Cheng, **Zongru Wu**, Zheng Wu, Gongshen Liu<sup>†</sup>, Zhuosheng Zhang<sup>†</sup>
 
 - AutoSOP turns software manuals into page-transition rules that guide GUI agents through unfamiliar tasks and reduce invalid actions.
-</div>
-</div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><img src='images/AAAI2026.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+</article>
 
-[GEM: Gaussian Embedding Modeling for Out-of-Distribution Detection in GUI Agents](https://arxiv.org/abs/2505.12842)
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/AAAI2026.png" aria-label="Enlarge figure for GEM: Gaussian Embedding Modeling for Out-of-Distribution Detection in GUI Agents"><img src="images/AAAI2026.png" alt="GEM figure" loading="lazy"></a></div>
 
-Zheng Wu, Pengzhou Cheng, **Zongru Wu**, Lingzhong Dong, Zhuosheng Zhang 
+<span class="venue">AAAI 2026</span>
 
--  In this work, we observe that the in-distribution input semantic space of GUI agents exhibits a clustering pattern with respect to the distance from the centroid. Based on the finding, we propose GEM, a novel method based on fitting a Gaussian mixture model over input embedding distances extracted from the GUI Agent that reflect its capability boundary. 
-</div>
-</div>
+#### [GEM: Gaussian Embedding Modeling for Out-of-Distribution Detection in GUI Agents](https://arxiv.org/abs/2505.12842)
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2025</div><img src='images/EMNLP2025.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+Zheng Wu, Pengzhou Cheng, **Zongru Wu**, Lingzhong Dong, Zhuosheng Zhang<sup>†</sup>
 
-[Hidden Ghost Hand: Unveiling Backdoor Vulnerabilities in MLLM-Powered Mobile GUI Agents](https://aclanthology.org/2025.findings-emnlp.411/)
+- GEM models the distribution of distances between input embeddings and their centroid to identify unfamiliar requests for GUI agents.
 
-Pengzhou Cheng, Haowen Hu, Zheng Wu, **Zongru Wu**, Tianjie Ju, Daizong Ding, Zhuosheng Zhang, Gongshen Liu 
+</article>
 
-- We propose AgentGhost—a stealthy and effective red-teaming backdoor attack framework, which reveals that GUI agents powered by MLLMs are vulnerable to backdoor attacks induced by interaction-level triggers. AgentGhost achieves 99.7% attack success with only 1% utility degradation, while our tailored defense reduces the attack success rate to 22.1%.
-</div>
-</div>
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/EMNLP2025.png" aria-label="Enlarge figure for Hidden Ghost Hand: Unveiling Backdoor Vulnerabilities in MLLM-Powered Mobile GUI Agents"><img src="images/EMNLP2025.png" alt="Hidden Ghost Hand figure" loading="lazy"></a></div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2025</div><img src='images/ICCV2025.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<span class="venue">EMNLP 2025</span>
 
-[Can Knowledge be Transferred from Unimodal to Multimodal? Investigating the Transitivity of Multimodal Knowledge Editing](https://iccv.thecvf.com/virtual/2025/poster/230)
+#### [Hidden Ghost Hand: Unveiling Backdoor Vulnerabilities in MLLM-Powered Mobile GUI Agents](https://aclanthology.org/2025.findings-emnlp.411/)
 
-Lingyong Fang, Xinzhong Wang, Depeng Wang, **Zongru Wu**, Ya Guo, Huijia Zhu, Zhuosheng Zhang, Gongshen Liu
+Pengzhou Cheng, Haowen Hu, Zheng Wu, **Zongru Wu**, Tianjie Ju, Daizong Ding, Zhuosheng Zhang<sup>†</sup>, Gongshen Liu<sup>†</sup>
 
-- Multimodal Large Language Models (MLLMs) contain a substantial amount of factual knowledge, which may become outdated or inaccurate over time. Consequently, various knowledge editing techniques have been proposed to update the knowledge encoded within these models. Previous approaches maintain modality consistency during both the editing and testing phases. However, in practical applications, it is desirable for knowledge to be transferable across different modalities, which can enhance the robustness of knowledge editing and potentially allow for cost-effective editing of multimodal knowledge using textual information. To address this, we introduce the concept of Transitivity of Multimodal Knowledge Editing (TMKE) and design corresponding evaluation criteria. Subsequently, we construct a corresponding TMKE Benchmark through an automated pipeline. We evaluate three MLLMs and five knowledge editing methods, uncovering limitations in the current models and methods concerning transitivity. Additionally, we analyze the intrinsic representations of the model during the editing process based on Knowledge Neurons to interpret the experimental phenomena.
-</div>
-</div>
+- AgentGhost reveals how triggers across multiple interactions can compromise mobile GUI agents. We also evaluate a defense against these attacks.
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACL 2025</div><img src='images/ACL2025.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+</article>
 
-[OS-Kairos: Adaptive Interaction for MLLM-Powered GUI Agents](https://aclanthology.org/2025.findings-acl.348/)
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/ICCV2025.png" aria-label="Enlarge figure for Can Knowledge be Transferred from Unimodal to Multimodal? Investigating the Transitivity of Multimodal Knowledge Editing"><img src="images/ICCV2025.png" alt="Can Knowledge be Transferred from Unimodal to Multimodal? Investigating the Transitivity of Multimodal Knowledge Editing figure" loading="lazy"></a></div>
 
-Pengzhou Cheng, Zheng Wu, **Zongru Wu**, Aston Zhang, Zhuosheng Zhang, Gongshen Liu
+<span class="venue">ICCV 2025</span>
 
-- By predicting confidence levels at each interaction step, we are releasing an adaptive GUI agent (OS-Kairos) that alleviates the over-execution of autonomous GUI agents, and significantly improves task success rates in complex scenarios.
-</div>
-</div>
+#### [Can Knowledge be Transferred from Unimodal to Multimodal? Investigating the Transitivity of Multimodal Knowledge Editing](https://iccv.thecvf.com/virtual/2025/poster/230)
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TNNLS</div><img src='images/TNNLS.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+Lingyong Fang, Xinzhong Wang, Depeng Wang, **Zongru Wu**, Ya Guo, Huijia Zhu<sup>†</sup>, Zhuosheng Zhang, Gongshen Liu<sup>†</sup>
 
-[Backdoor Attacks and Countermeasures in Natural Language Processing Models: A Comprehensive Security Review](https://ieeexplore.ieee.org/document/10905032)
+- The TMKE benchmark tests whether knowledge edits made in one modality carry over to another across three multimodal models and five editing methods.
 
-Pengzhou Cheng, **Zongru Wu**, Wei Du, Haodong Zhao, Wei Lu, Gongshen Liu
+</article>
 
-- We provide the natural language processing (NLP) community with a timely review of backdoor attacks and countermeasures. 
-</div>
-</div>
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/ACL2025.png" aria-label="Enlarge figure for OS-Kairos: Adaptive Interaction for MLLM-Powered GUI Agents"><img src="images/ACL2025.png" alt="OS-Kairos figure" loading="lazy"></a></div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NAACL 2025</div><img src='images/NAACL2025.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<span class="venue">ACL 2025</span>
 
-[SynGhost: Invisible and Universal Task-agnostic Backdoor Attack via Syntactic Transfer](https://openreview.net/forum?id=C4N3PLwOwM&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3Daclweb.org%2FNAACL%2F2025%2FConference%2FAuthors%23your-submissions))
+#### [OS-Kairos: Adaptive Interaction for MLLM-Powered GUI Agents](https://aclanthology.org/2025.findings-acl.348/)
 
-Pengzhou Cheng, Wei Du, **Zongru Wu**, Fengwei Zhang, Libo Chen, Zhuosheng Zhang, Gongshen Liu
+Pengzhou Cheng, Zheng Wu, **Zongru Wu**, Tianjie Ju, Aston Zhang, Zhuosheng Zhang<sup>†</sup>, Gongshen Liu<sup>†</sup>
 
-- We propose maxEntropy, an entropy-based poisoning filter that accurately detects existing task-agnostic backdoors. To further expose the vulnerabilities in PLMs, we propose SynGhost, an invisible and universal task-agnostic backdoor.
-</div>
-</div>
+- OS-Kairos estimates confidence at each step to decide when a GUI agent should request human input.
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TVT 2025</div><img src='images/mkf-ads.png' alt="Teacher and student models in MKF-ADS" loading="lazy" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+</article>
 
-[MKF-ADS: Multi-Knowledge Fusion Based Anomaly Detection System in Vehicular Control Area Networks](https://doi.org/10.1109/TVT.2025.3564575)
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/TNNLS.png" aria-label="Enlarge figure for Backdoor Attacks and Countermeasures in Natural Language Processing Models: A Comprehensive Security Review"><img src="images/TNNLS.png" alt="Backdoor Attacks and Countermeasures in Natural Language Processing Models figure" loading="lazy"></a></div>
 
-Pengzhou Cheng, Shouxuan Liu, **Zongru Wu**, Lixing Tan, Gongshen Liu
+<span class="venue journal">IEEE TNNLS 2025</span>
+
+#### [Backdoor Attacks and Countermeasures in Natural Language Processing Models: A Comprehensive Security Review](https://ieeexplore.ieee.org/document/10905032)
+
+Pengzhou Cheng, **Zongru Wu**, Wei Du, Haodong Zhao, Wei Lu, Gongshen Liu<sup>†</sup>
+
+- We review backdoor attacks and defenses across the NLP model lifecycle and compare the assumptions behind existing countermeasures.
+
+</article>
+
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/NAACL2025.png" aria-label="Enlarge figure for SynGhost: Invisible and Universal Task-agnostic Backdoor Attack via Syntactic Transfer"><img src="images/NAACL2025.png" alt="SynGhost figure" loading="lazy"></a></div>
+
+<span class="venue">NAACL 2025</span>
+
+#### [SynGhost: Invisible and Universal Task-agnostic Backdoor Attack via Syntactic Transfer](https://aclanthology.org/2025.findings-naacl.196/)
+
+Pengzhou Cheng, Wei Du, **Zongru Wu**, Fengwei Zhang, Libo Chen, Zhuosheng Zhang<sup>†</sup>, Gongshen Liu<sup>†</sup>
+
+- SynGhost reveals how syntactic patterns can trigger backdoors across downstream tasks. The maxEntropy filter identifies suspicious inputs.
+
+</article>
+
+<article class="paper" markdown="1">
+<div class="illustration"><a class="figure" href="images/mkf-ads.png" aria-label="Enlarge figure for MKF-ADS: Multi-Knowledge Fusion Based Anomaly Detection System in Vehicular Control Area Networks"><img src="images/mkf-ads.png" alt="Teacher and student models in MKF-ADS" loading="lazy"></a></div>
+
+<span class="venue journal">IEEE TVT 2025</span>
+
+#### [MKF-ADS: Multi-Knowledge Fusion Based Anomaly Detection System in Vehicular Control Area Networks](https://doi.org/10.1109/TVT.2025.3564575)
+
+Pengzhou Cheng, Shouxuan Liu, **Zongru Wu**, Lixing Tan, Gongshen Liu<sup>†</sup>
 
 - MKF-ADS combines temporal patterns within individual signals with dependencies across signals to detect anomalies in vehicle networks.
+
+</article>
+
+
+<h2 id="-tutorials-and-contributions">Tutorials and contributions</h2>
+
+<div class="panel tutorials" markdown="1">
+
+I contributed to two course series on large language models.
+
+- [大模型开发全流程](https://www.hiascend.com/edu/growth/lm-development#classification-floor-1)
+- [Dive into LLMs · 动手学大模型](https://github.com/Lordog/dive-into-llms)
+
 </div>
+
+<h2 id="-honors-and-awards">Honors and awards</h2>
+
+- *2024.12* First-Class Cybersecurity Scholarship, Shanghai Jiao Tong University
+- *2023.10* Excellent Student Award, Shanghai Jiao Tong University
+- *2022.06* Excellent Bachelor's Thesis, Wuhan University
+- *2022.05* Outstanding Graduate, Wuhan University
+- *2021.08* Second Prize, 14th National College Student Information Security Contest (CISCN)
+- *2021* Meritorious Winner, Mathematical Contest in Modeling (MCM)
+
+<h2 id="-educations">Education</h2>
+
+- *Oct 2025 – Present* **National University of Singapore**<br>Visiting PhD student, School of Computing
+- *Sep 2022 – Present* **Shanghai Jiao Tong University**<br>PhD candidate, School of Cyber Science and Engineering
+- *Sep 2018 – Jun 2022* **Wuhan University**<br>Bachelor of Engineering, School of Cyber Science and Engineering
+
+<h2 id="-academic-service">Academic service</h2>
+
+<div class="panel service" markdown="1">
+
+**Conference reviewer** · ACL ARR 2024, NAACL ARR 2025, IJCNN 2025, ACL ARR 2025, EMNLP ARR 2025, CHI 2026, ICLR 2026, ICML 2026
+
+**Journal reviewer** · Pattern Recognition, IJHCI, TALLIP
+
+**Teaching assistant** · Operating System, Spring 2024 and Spring 2025
+
 </div>
-
-<span class='anchor' id='-tutorials-and-contributions'></span>
-
-# 🛠️ Tutorials and Contributions
-- Participating: <span style="color:purple">**《大模型开发全流程》Course Series**</span> [Link](https://www.hiascend.com/edu/growth/lm-development#classification-floor-1).
-- Participating: <span style="color:purple">**Dive into LLMs《动手学大模型》Course Series**</span> <a class="github-button" href="https://github.com/Lordog/dive-into-llms" data-icon="octicon-star" data-show-count="true" aria-label="Star dive-into-llms on GitHub">dive-into-llms</a>
-
-<span class='anchor' id='-honors-and-awards'></span>
-
-# 🎖 Honors and Awards
-- *2024.12* The Shanghai Jiao Tong University First-Class Cybersecurity Scholarship.
-- *2023.10* The Shanghai Jiao Tong University Excellent Student Award.
-- *2022.06* Excellent Bachelor's Thesis of Wuhan University.
-- *2022.05* Outstanding Graduates of Wuhan University.
-- *2021.08* The Second Place Winner Award of the 14th National College Student Information Security Contest
-(CISCN2021).
-- *2021* The Meritorious Winner in the Mathematical Contest in Modeling (MCM).
-
-
-<span class='anchor' id='-educations'></span>
-
-# 📖 Educations
-- *2025.10 - (now)*, National University of Singapore, visiting PhD Student. -  SCHOOL OF COMPUTING (SoC).
-- *2022.09 - (now)*, Shanghai Jiao Tong University, Ph.D. - SCHOOL OF CYBER SCIENCE AND ENGINEERING.
-- *2018.09 - 2022.06*, Wuhan University, Bachelor of Engineering - SCHOOL OF CYBER SCIENCE AND ENGINEERING.
-
-<span class='anchor' id='-academic-service'></span>
-
-# 🎓 Academic Service
-- Conference Reviewer: ACL ARR 2024, NAACL ARR 2025, IJCNN 2025, ACL ARR 2025, EMNLP ARR 2025, CHI 2026, ICLR 2026, ICML 2026.
-- Journal Reviewer: Pattern Recognition, IJHCI, TALLIP.
-- Teaching Assistant: "Operating System", Spring 2024, Spring 2025.
