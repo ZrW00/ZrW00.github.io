@@ -92,9 +92,13 @@
   }
 
   img {
+    display: block;
+    width: 100%;
     max-width: 175px;
-    min-width: 75px;
+    aspect-ratio: 1;
     border-radius: 50%;
+    object-fit: cover;
+    object-view-box: inset(4% 13.75% 24.75% 15%);
 
     @include breakpoint($large) {
       padding: 5px;
