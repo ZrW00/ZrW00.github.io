@@ -2,7 +2,7 @@
 layout: home
 permalink: /
 title: Zongru Wu
-excerpt: "Zongru Wu studies continuous adaptation in AI agents, GUI interaction, and language model security."
+excerpt: "Zongru Wu studies LLM Agents and AI Security."
 redirect_from:
   - /about/
   - /about.html
@@ -12,9 +12,9 @@ redirect_from:
 
 <div class="panel bio" markdown="1">
 
-I am a PhD candidate at the School of Cyber Science and Engineering, **Shanghai Jiao Tong University**, advised by [Gongshen Liu](https://www.cs.sjtu.edu.cn/jiaoshiml/liugongshen.html) and [Zhuosheng Zhang](https://bcmi.sjtu.edu.cn/home/zhangzs/). I am also a visiting PhD student at the School of Computing, **National University of Singapore**, working with [Wynne Hsu](https://www.comp.nus.edu.sg/~whsu/), [Mong Li Lee](https://www.comp.nus.edu.sg/~leeml/) and [Hao Fei](https://haofei.vip/). I received my bachelor's degree in Cyber Science and Engineering from Wuhan University in 2022.
+I am a PhD candidate in the School of Computer Science at **Shanghai Jiao Tong University**, advised by [Prof. Gongshen Liu](https://www.cs.sjtu.edu.cn/jiaoshiml/liugongshen.html) and [Asst. Prof. Zhuosheng Zhang](https://bcmi.sjtu.edu.cn/home/zhangzs/). Previously, I was a visiting PhD student in the School of Computing at **National University of Singapore**, advised by [Prof. Wynne Hsu](https://www.comp.nus.edu.sg/~whsu/), [Prof. Mong Li Lee](https://www.comp.nus.edu.sg/~leeml/), and [Dr. Hao Fei](https://haofei.vip/). Prior to my PhD, I received a BS degree in Cyber Science and Engineering from Wuhan University in 2022.
 
-My research focuses on **LLM agents** and **language model security**. I study how agents continually adapt after deployment, interact with graphical interfaces, and respond to backdoor attacks.
+My research focuses on **LLM agents** and **AI security**.
 
 <div class="collaboration">
   <strong>Prospective collaborators:</strong> Feel free to <a href="mailto:{{ site.author.email }}">email me</a> to discuss or collaborate on any research topic that interests you.
@@ -57,9 +57,9 @@ My research focuses on **LLM agents** and **language model security**. I study h
 
 **Zongru Wu**, Hongbo Qiu, Yi Ren, Bobo Li, Tianjie Ju, Kelvin J. L. Koa, Wynne Hsu, Mong Li Lee, Hao Fei, Zhuosheng Zhang<sup>†</sup>, Gongshen Liu<sup>†</sup>, Michael Wooldridge, Shengqiong Wu<sup>†</sup>
 
-- Most agents remain largely fixed after deployment. How can they **continuously adapt** to dynamic, open-ended environments?
-- We formalize agent evolution through a six-component **evolutionary strategy** and define **five stages** based on evolutionary autonomy, supervision autonomy, and the scope and coordination of updates.
-- **MUSE** explores Stage 4, metacognitive self-evolution. It diagnoses capability gaps to decide when and what to update, derives tasks and rewards from interactions, and coordinates changes to model weights, tools, experience, and principles.
+- Most agents remain largely fixed after deployment, limiting their ability to **continuously adapt** to dynamic, open-ended environments.
+- We formalize *agent evolution* through a six-component **evolutionary strategy** and define a **five-stage evolutionary spectrum** along three dimensions: evolutionary autonomy, supervision autonomy, and optimization scope and coordination.
+- Grounded in this framework, **MUSE** targets Stage 4 (metacognitive self-evolution). It diagnoses capability gaps to determine *when* to evolve and *what* to update, constructs supplementary tasks and rewards from environmental interactions, and coordinates refinement across model weights, tools, experiences, and principles.
 
 </article>
 
